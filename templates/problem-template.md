@@ -1,33 +1,63 @@
-# Problem Title
+# Problem Title / Título del problema
 
-<!-- Nombre breve y descriptivo del problema -->
+## Description / Descripción
 
-## Description
+**EN:** Clear explanation of the problem.
 
-<!-- ¿Qué ocurre? Describe el problema con claridad y contexto suficiente para que alguien ajeno al tema lo entienda. -->
+**ES:** Explicación clara del problema.
 
-## Who is affected
+---
 
-<!-- ¿Qué personas, comunidades, sectores u organizaciones sufren este problema? Incluye escala aproximada si se conoce. -->
+## Who is affected? / ¿Quién está afectado?
 
-## Current situation
+**EN:** List affected groups.
 
-<!-- ¿Cómo se manifiesta el problema hoy? ¿Cuándo ocurre, con qué frecuencia, en qué condiciones? -->
+**ES:** Lista los grupos afectados.
 
-## Existing solutions
+- 
 
-<!-- ¿Qué se ha intentado o qué soluciones ya existen? Enlaza a documentos en solutions/ si están registrados. -->
+---
 
-## Limitations of existing solutions
+## Current situation / Situación actual
 
-<!-- ¿Por qué las soluciones actuales no son suficientes? ¿Qué falla, qué falta o qué no escala? -->
+**EN:** How the problem is currently handled (if at all).
 
-## Severity
+**ES:** Cómo se maneja el problema actualmente (si es que se maneja).
 
-<!-- Selecciona uno: Low / Medium / High / Critical -->
+---
 
-**Severity:** 
+## Existing solutions / Soluciones existentes
 
-## Notes
+**EN:** List known tools or initiatives. Link to documents in `solutions/` if registered.
 
-<!-- Información adicional, fuentes, observaciones o contexto que no encaje en las secciones anteriores. -->
+**ES:** Lista herramientas o iniciativas conocidas. Enlaza a documentos en `solutions/` si están registrados.
+
+- 
+
+---
+
+## Limitations of existing solutions / Limitaciones de las soluciones existentes
+
+**EN:** What is missing or failing?
+
+**ES:** ¿Qué falta o qué está fallando?
+
+- 
+
+---
+
+## Severity / Severidad
+
+**EN:** Low / Medium / High / Critical
+
+**ES:** Baja / Media / Alta / Crítica
+
+**Severity / Severidad:**
+
+---
+
+## Notes / Notas
+
+**EN:** Additional relevant context.
+
+**ES:** Contexto adicional relevante.
