@@ -4,6 +4,10 @@
 
 **ES:** Esta carpeta identifica **necesidades no cubiertas**: capacidades que faltan tras analizar problemas documentados y soluciones existentes.
 
+> **EN:** Gaps emerge from **collective analysis** of problems and solutions — not from individual assumptions. See [Collaborative by design](../README.md#collaborative-by-design--colaborativo-por-diseño).
+>
+> **ES:** Las brechas surgen del **análisis colectivo** de problemas y soluciones — no de suposiciones individuales. Ver [Colaborativo por diseño](../README.md#collaborative-by-design--colaborativo-por-diseño).
+
 ---
 
 ## Purpose / Propósito

@@ -4,6 +4,10 @@
 
 **ES:** Esta carpeta contiene **problemas reales del mundo** documentados de forma estructurada.
 
+> **EN:** This folder starts empty on purpose. Problems are added **collaboratively** by contributors — not by a single maintainer. See [Collaborative by design](../README.md#collaborative-by-design--colaborativo-por-diseño) in the root README.
+>
+> **ES:** Esta carpeta empieza vacía a propósito. Los problemas se agregan de forma **colaborativa** por quienes contribuyen — no por un solo mantenedor. Ver [Colaborativo por diseño](../README.md#collaborative-by-design--colaborativo-por-diseño) en el README principal.
+
 ---
 
 ## Purpose / Propósito

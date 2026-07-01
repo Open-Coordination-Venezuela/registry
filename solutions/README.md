@@ -4,6 +4,10 @@
 
 **ES:** Esta carpeta documenta **herramientas, plataformas e iniciativas existentes** que abordan problemas registrados en el registry.
 
+> **EN:** Solutions are documented **collaboratively**. If you know a tool or initiative that addresses a registered problem, open a pull request. See [Collaborative by design](../README.md#collaborative-by-design--colaborativo-por-diseño).
+>
+> **ES:** Las soluciones se documentan de forma **colaborativa**. Si conoces una herramienta o iniciativa que aborda un problema registrado, abre un pull request. Ver [Colaborativo por diseño](../README.md#collaborative-by-design--colaborativo-por-diseño).
+
 ---
 
 ## Purpose / Propósito

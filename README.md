@@ -73,6 +73,34 @@ Problema → Soluciones existentes → Brechas → Decisión
 
 ---
 
+## Collaborative by design / Colaborativo por diseño
+
+**EN:** This registry is **not built by one person**. It is a **shared knowledge base** that grows through open contribution from anyone with verifiable information — researchers, volunteers, organizations, affected communities, and practitioners on the ground.
+
+No single maintainer is expected to document every problem, solution, or gap. The system's value comes from **many people adding, reviewing, and improving entries over time**.
+
+### How collaboration works / Cómo funciona la colaboración
+
+| EN | ES |
+|----|-----|
+| **Anyone can propose** — Open an issue or pull request with a problem, solution, or gap | **Cualquiera puede proponer** — Abre un issue o pull request con un problema, solución o brecha |
+| **Many hands, one structure** — Everyone uses the same templates so entries stay comparable | **Muchas manos, una estructura** — Todos usan las mismas plantillas para que las entradas sean comparables |
+| **Improve, don't duplicate** — Update existing documents when you have better or newer information | **Mejora, no dupliques** — Actualiza documentos existentes cuando tengas información mejor o más reciente |
+| **Review together** — Pull requests are reviewed collectively before merging | **Revisión colectiva** — Los pull requests se revisan en conjunto antes de integrarse |
+| **No expertise gate** — You don't need to be a developer; lived experience and field knowledge count | **Sin barrera de experticia** — No necesitas ser desarrollador/a; la experiencia vivida y el conocimiento de terreno cuentan |
+
+### Current status / Estado actual
+
+**EN:** The registry currently has its **operational structure** (folders, guides, and templates) but **no real-world entries yet**. That is intentional. The first documented problems, solutions, and gaps will come from **collaborative contributions** — not from a single author filling the repository alone.
+
+If you know a real problem worth documenting, a solution that already exists, or a gap that needs to be recorded: **you are the right person to start that entry.**
+
+**ES:** El registry tiene hoy su **estructura operativa** (carpetas, guías y plantillas), pero **aún no tiene entradas del mundo real**. Eso es intencional. Los primeros problemas, soluciones y brechas documentados surgirán de **aportes colaborativos** — no de una sola persona llenando el repositorio en solitario.
+
+Si conoces un problema real que vale la pena documentar, una solución que ya existe o una brecha que debe quedar registrada: **tú eres la persona indicada para iniciar esa entrada.**
+
+---
+
 ## Repository structure / Estructura del repositorio
 
 ```
